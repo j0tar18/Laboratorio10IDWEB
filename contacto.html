@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con Agencia Web - Solicita una cotización gratuita">
+    <title>Contacto - Agencia Web</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <nav class="navegacion" aria-label="Navegación principal">
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="portafolio.html">Portafolio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contacto.html" class="activo" aria-current="page">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contenido-principal">
+            <h1>Contáctanos</h1>
+            <p class="introduccion">¿Tienes un proyecto en mente? Nos encantaría conocer tus ideas y ayudarte a hacerlas realidad</p>
+            
+            <div class="contenedor-contacto">
+                <form class="formulario-contacto" action="#" method="post">
+                    <div class="campo">
+                        <label for="nombre">Nombre completo *</label>
+                        <input 
+                            type="text" 
+                            id="nombre" 
+                            name="nombre" 
+                            placeholder="Ej: Juan Pérez" 
+                            required
+                            aria-required="true">
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="correo">Correo electrónico *</label>
+                        <input 
+                            type="email" 
+                            id="correo" 
+                            name="correo" 
+                            placeholder="tu@email.com" 
+                            required
+                            aria-required="true">
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefono">Teléfono</label>
+                        <input 
+                            type="tel" 
+                            id="telefono" 
+                            name="telefono" 
+                            placeholder="+51 999 999 999">
+                    </div>
+
+                    <div class="campo">
+                        <label for="servicio">Servicio de interés</label>
+                        <select id="servicio" name="servicio">
+                            <option value="">Selecciona un servicio</option>
+                            <option value="desarrollo">Desarrollo Web</option>
+                            <option value="diseno">Diseño UX/UI</option>
+                            <option value="seo">Optimización</option>
+                            <option value="marketing">Marketing Digital</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="mensaje">Mensaje *</label>
+                        <textarea 
+                            id="mensaje" 
+                            name="mensaje" 
+                            rows="6" 
+                            placeholder="Cuéntanos sobre tu proyecto..."
+                            required
+                            aria-required="true"></textarea>
+                    </div>
+
+                    <div class="campo-checkbox">
+                        <input type="checkbox" id="privacidad" name="privacidad" required>
+                        <label for="privacidad">Acepto la política de privacidad y el tratamiento de mis datos</label>
+                    </div>
+                    
+                    <button type="submit" class="boton-enviar">Enviar mensaje</button>
+                    <p class="texto-pequeno">* Campos obligatorios</p>
+                </form>
+
+                <aside class="info-contacto">
+                    <h2>Otras formas de contacto</h2>
+                    <div class="metodo-contacto">
+                        <h3>📧 Email</h3>
+                        <p><a href="mailto:info@agenciaweb.com">info@agenciaweb.com</a></p>
+                    </div>
+                    <div class="metodo-contacto">
+                        <h3>📱 Teléfono</h3>
+                        <p><a href="tel:+51999999999">+51 999 999 999</a></p>
+                    </div>
+                    <div class="metodo-contacto">
+                        <h3>⏰ Horario</h3>
+                        <p>Lunes a Viernes<br>9:00 AM - 6:00 PM</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2025 Laboratorio 10 - Introducción al Desarrollo Web</p>
+    </footer>
+</body>
+</html>
